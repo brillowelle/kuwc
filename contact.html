@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact & Book | Kerala Unani Wellness Clinic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav-header" id="header">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-mark">✦</span>
+      <div class="logo-text">
+        <span class="logo-primary">Kerala Unani</span>
+        <span class="logo-secondary">Wellness Clinic</span>
+      </div>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="gallery.html" class="nav-link">Gallery</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+      <a href="contact.html" class="nav-cta">Book Consultation</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-content">
+    <p class="hero-eyebrow fade-up">BOOK YOUR VISIT</p>
+    <h1 class="page-hero-title fade-up delay-1">Speak with the clinic,<br><em>start with clarity.</em></h1>
+    <p class="page-hero-sub fade-up delay-2">Connect in minutes to plan your next step with confidence.</p>
+    <div class="fade-up delay-3">
+      <a href="https://wa.me/447570086987" class="btn btn-primary" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Chat
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT BODY -->
+<section class="section contact-section">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- FORM -->
+      <div class="contact-form-wrap reveal">
+        <h2 class="section-title">Send an Enquiry</h2>
+        <p>Fill in the form below and we'll respond within one working day.</p>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Your first name" required>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Your last name" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+44 ...">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service">Service of Interest</label>
+            <select id="service" name="service">
+              <option value="" disabled selected>Select a service</option>
+              <option value="consultation">Unani Holistic Consultation</option>
+              <option value="hijama">Hijama &amp; Cupping Therapy</option>
+              <option value="counselling">Wellness Counselling</option>
+              <option value="general">General Enquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Enquiry</button>
+          <p class="form-privacy">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            We respect your privacy. Your details will never be shared with third parties.
+          </p>
+        </form>
+        <!-- WhatsApp shortcut -->
+        <a href="https://wa.me/447570086987" class="whatsapp-shortcut" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <div>
+            <strong>Chat on WhatsApp</strong>
+            <span>Quick questions? Message us directly</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- INFO SIDEBAR -->
+      <div class="contact-info reveal delay-1">
+        <div class="info-card">
+          <h4>Contact Details</h4>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .82h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <span class="info-label">Phone</span>
+              <a href="tel:07570086987">07570 086 987</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <span class="info-label">Email</span>
+              <a href="mailto:doctor@unani.uk">doctor@unani.uk</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="info-label">Address</span>
+              <span>Bliss Gx, Station Road<br>Gerrards Cross, SL9 8EL<br>Buckinghamshire, UK</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div>
+              <span class="info-label">Website</span>
+              <a href="https://www.unani.uk" target="_blank">www.unani.uk</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h4>Clinic Timings</h4>
+          <div class="timings-list">
+            <div class="timing-row">
+              <span class="timing-day">Monday</span>
+              <span class="timing-hours">9:00 AM – 6:00 PM</span>
+            </div>
+            <div class="timing-row">
+              <span class="timing-day">Tuesday</span>
+              <span class="timing-hours">9:00 AM – 6:00 PM</span>
+            </div>
+            <div class="timing-row">
+              <span class="timing-day">Wednesday</span>
+              <span class="timing-hours">9:00 AM – 6:00 PM</span>
+            </div>
+            <div class="timing-row">
+              <span class="timing-day">Thursday</span>
+              <span class="timing-hours">9:00 AM – 6:00 PM</span>
+            </div>
+            <div class="timing-row">
+              <span class="timing-day">Friday</span>
+              <span class="timing-hours">9:00 AM – 6:00 PM</span>
+            </div>
+            <div class="timing-row">
+              <span class="timing-day">Saturday</span>
+              <span class="timing-hours">10:00 AM – 4:00 PM</span>
+            </div>
+            <div class="timing-row closed">
+              <span class="timing-day">Sunday</span>
+              <span class="timing-hours closed-tag">Closed</span>
+            </div>
+          </div>
+          <p class="timings-note">⚠ Please confirm timings when booking — hours may vary on public holidays.</p>
+        </div>
+
+        <!-- MAP -->
+        <div class="info-card map-card">
+          <h4>Bliss Gx, Gerrards Cross</h4>
+          <p class="map-address">Station Road, Gerrards Cross, SL9 8EL, Buckinghamshire</p>
+          <div class="map-embed">
+            <iframe
+              src="https://maps.google.com/maps?q=Bliss+Gx+Station+Road+Gerrards+Cross+SL9+8EL&output=embed"
+              width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Clinic Location">
+            </iframe>
+          </div>
+          <a href="https://maps.google.com/?q=Bliss+Gx+Station+Road+Gerrards+Cross+SL9+8EL" target="_blank" class="map-link">Open in Google Maps →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="cta-inner">
+    <div class="cta-ornament">✦</div>
+    <p class="section-eyebrow light">No Commitment Needed</p>
+    <h2>Every service starts free</h2>
+    <p>All three of our treatment pillars offer a free 5-minute introductory session. Get in touch, share your concern, and let's talk about how we can help.</p>
+    <div class="cta-actions">
+      <a href="https://wa.me/447570086987" class="btn btn-light" target="_blank">WhatsApp Chat</a>
+      <a href="tel:07570086987" class="btn btn-ghost-light">Call Us Directly</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-mark">✦</span>
+          <div class="logo-text">
+            <span class="logo-primary">Kerala Unani</span>
+            <span class="logo-secondary">Wellness Clinic</span>
+          </div>
+        </div>
+        <p class="footer-tagline">The healing touch of holistic Unani. Practising at Bliss Gx, Gerrards Cross, Buckinghamshire.</p>
+        <p class="footer-web">www.unani.uk</p>
+      </div>
+      <div class="footer-col">
+        <h5>Pages</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html#consultation">Unani Consultation</a></li>
+          <li><a href="services.html#hijama">Hijama &amp; Cupping</a></li>
+          <li><a href="services.html#counselling">Wellness Counselling</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:07570086987">07570 086 987</a></li>
+          <li><a href="mailto:doctor@unani.uk">doctor@unani.uk</a></li>
+          <li>Bliss Gx, Station Road<br>Gerrards Cross, SL9 8EL</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Kerala Unani Wellness Clinic. All rights reserved.</p>
+      <p>Designed by <a href="#">Brillowelle</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
